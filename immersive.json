@@ -1,7 +1,7 @@
 {
-  "latest_version": "3.0.6",
-  "notes": "3.0.6: fixes silent height sweeps on some older Denon receivers and shows the Evo mic positions on a sketch - no need to measure again. Free update for all owners.",
-  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.6/GSonicImmersive-3.0.6-Setup.msi",
-  "sha256": "0c76cb2a678e1d44b1e45c53aa958c03ab8efedaea7ec3ff489d37f9f7228bd5",
-  "size": 71892992
+  "latest_version": "3.0.7",
+  "notes": "3.0.7: AVR Reset and measurements can recover from a short HDMI dropout, and OmniMic .omm calibration files are supported - no need to measure again. Free update for all owners.",
+  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.7/GSonicImmersive-3.0.7-Setup.msi",
+  "sha256": "65f1a26aa7041c58909084d3f5bed24a0b24a2db50abd3d87eb02733c84b8e59",
+  "size": 71909376
 }
