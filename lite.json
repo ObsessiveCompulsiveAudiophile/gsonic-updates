@@ -1,7 +1,7 @@
 {
- "latest_version": "1.0.6",
- "notes": "1.0.6 - clearer dialogue where the center speaker and the subwoofer meet (MultEQ XT receivers); the Flat curve now also times the subwoofer for a center speaker that is corrected in time.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.6/GSonicEvoLite-1.0.6.msi",
- "sha256": "78984010a34b74838520493a3b2cbfc333470ea94e23acbe30ff657729812ecc",
- "size": 73448881
+ "latest_version": "1.0.7",
+ "notes": "1.0.7 - a transfer now also asks the receiver for Reference in its settings; a stricter confirmation on the Transfer screen; the subwoofer on the Target chart; one scale for the Review's charts; clearer words about the highs.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.7/GSonicEvoLite-1.0.7.msi",
+ "sha256": "9a98066c9b08daf5be69e9685c07f483e955ee44e4729bc31e75b1e931bfd1ad",
+ "size": 73465265
 }
