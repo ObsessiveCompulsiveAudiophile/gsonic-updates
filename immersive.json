@@ -1,7 +1,7 @@
 {
-  "latest_version": "3.0.7",
-  "notes": "3.0.7: AVR Reset and measurements can recover from a short HDMI dropout, and OmniMic .omm calibration files are supported - no need to measure again. Free update for all owners.",
-  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.7/GSonicImmersive-3.0.7-Setup.msi",
-  "sha256": "65f1a26aa7041c58909084d3f5bed24a0b24a2db50abd3d87eb02733c84b8e59",
-  "size": 71909376
+  "latest_version": "3.0.8",
+  "notes": "3.0.8: a new Tone Player helps you find what rattles in the room, and Mic Centering stays steady in rooms with strong reflections - no need to measure again. Free update for all owners.",
+  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.8/GSonicImmersive-3.0.8-Setup.msi",
+  "sha256": "80c830aede3b23cd0ea38efe9be51e28946392b81277be3594688c25b9ce70e8",
+  "size": 71921664
 }
