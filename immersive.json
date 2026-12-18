@@ -1,7 +1,7 @@
 {
-  "latest_version": "3.0.8",
-  "notes": "3.0.8: a new Tone Player helps you find what rattles in the room, and Mic Centering stays steady in rooms with strong reflections - no need to measure again. Free update for all owners.",
-  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.8/GSonicImmersive-3.0.8-Setup.msi",
-  "sha256": "80c830aede3b23cd0ea38efe9be51e28946392b81277be3594688c25b9ce70e8",
-  "size": 71921664
+  "latest_version": "3.0.9",
+  "notes": "3.0.9: in Evo Lite/32 mode, GSonic tells you when something in the room buzzes along with the sweeps, and Rattle Finder helps you track it down - no need to measure again. Free update for all owners.",
+  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.9/GSonicImmersive-3.0.9-Setup.msi",
+  "sha256": "78600302b1d4970c5c508465587c1b4bce979b16698cc8c91c2b561849f17821",
+  "size": 71942144
 }
