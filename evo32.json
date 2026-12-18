@@ -1,7 +1,7 @@
 {
- "latest_version": "2.2.0",
- "notes": "2.2.0 \u2014 an optional alternative calibration when the two front speakers work against each other in the bass (offered on the result screen where a loss of 3 dB or more is measured, kept only when it measures better); your subwoofer's own measured response on the Target chart, down to 10 Hz; the Review charts share one vertical scale; the Transfer screen always acts on exactly what was checked and confirmed; every standard calibration identical to 2.1.2.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.2.0/GSonicEvo32-2.2.0.msi",
- "sha256": "1e5268a6516f3590a571fca087ba64a5112008a4b7607af244ec65ed53791a0e",
- "size": 72240760
+ "latest_version": "2.3.0",
+ "notes": "2.3.0 \u2014 lower crossovers where they measure as well as higher ones, speakers and subwoofers that add up, and a closer correction of every speaker; Dialogue clarity keeps the front speakers' full bass when the center crosses over at 40 Hz; the Review screen can draw the alternative calibration over the result; the Transfer screen says when the receiver's 2ch Playback setting is on Manual. Calculate again from your existing measurement to get it: no new measurement is needed.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.3.0/GSonicEvo32-2.3.0.msi",
+ "sha256": "96197f7740d2c6d9ef9a17ea211b4d4021052a3672adb124b1463b2d727bf0af",
+ "size": 71765624
 }
