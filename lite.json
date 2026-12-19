@@ -1,7 +1,7 @@
 {
- "latest_version": "1.0.7",
- "notes": "1.0.7 - a transfer now also asks the receiver for Reference in its settings; a stricter confirmation on the Transfer screen; the subwoofer on the Target chart; one scale for the Review's charts; clearer words about the highs.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.7/GSonicEvoLite-1.0.7.msi",
- "sha256": "9a98066c9b08daf5be69e9685c07f483e955ee44e4729bc31e75b1e931bfd1ad",
- "size": 73465265
+ "latest_version": "1.0.8",
+ "notes": "1.0.8 - tighter, better-timed bass; a smoother choice of bass settings; higher bass curves calculate through; calculations about twice as fast. To benefit, calculate again from the measurement you already have.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.8/GSonicEvoLite-1.0.8.msi",
+ "sha256": "0c96285ed58dcb985485b1d62afcb4965324ddeac00699b67f6e8f7188097916",
+ "size": 73571761
 }
