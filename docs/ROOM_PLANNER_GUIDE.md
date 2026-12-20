@@ -91,9 +91,9 @@ single seat it cannot.
 crossover the receiver uses for the fronts, say whether their bass is a sealed box, ported or full range, and where
 they are 3 dB down. Opened from a session, these come from your run.
 
-**The subwoofers.** Tick the ones you have (up to four) and drag them on the plan or type their place. Their delay,
-level and polarity are what a calibration would set — *Auto-align* finds them for the positions as drawn; you do not
-tune them by hand.
+**The subwoofers.** Tick the ones you have (up to four) and drag them on the plan or type their place: the middle of
+the cone, not a corner of the box (see the questions in section 9). Their delay, level and polarity are what a
+calibration would set — *Auto-align* finds them for the positions as drawn; you do not tune them by hand.
 
 **Placing the speakers from your measurement.** With a measured session the button *Place the speakers from my
 measurement* puts the fronts where the measurement heard them. One thing to know: a cluster of microphone positions
@@ -204,6 +204,13 @@ measurement and a new run change your calibration.
 
 **Do I need a measurement to use it?** No — draw a room and play. With a measured session you get two things more: the
 speakers placed from the measurement, and the check that tells you how far to trust the map in your room.
+
+**Which point of the subwoofer do x, y and height mean?** The middle of the cone, not a corner of the box: the planner
+treats each subwoofer as a single point where the sound comes from. x is the distance from the left wall as you face the
+speakers, y the distance from the front wall, and height is from the floor up to the middle of the cone. With the units
+set to feet, x 2 and y 4 mean that the middle of the cone stands 2 ft from the left wall and 4 ft from the front wall.
+For a subwoofer with two drivers, or one that fires at the floor, use the middle of the box. There is no need to be
+exact: 10 cm (4 inches) either way typically changes the flatness by about 0.1 dB.
 
 **Why does the sub's drawn position matter for the check?** The check compares the sweep recorded at one real position
 with the model at that same position. Put the subwoofer where it stood when you measured, then move it afterwards.
