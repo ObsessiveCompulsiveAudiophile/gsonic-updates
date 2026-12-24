@@ -1,7 +1,7 @@
 {
- "latest_version": "2.3.0",
- "notes": "2.3.0 \u2014 lower crossovers where they measure as well as higher ones, speakers and subwoofers that add up, and a closer correction of every speaker; Dialogue clarity keeps the front speakers' full bass when the center crosses over at 40 Hz; the Review screen can draw the alternative calibration over the result; the Transfer screen says when the receiver's 2ch Playback setting is on Manual. Calculate again from your existing measurement to get it: no new measurement is needed.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.3.0/GSonicEvo32-2.3.0.msi",
- "sha256": "96197f7740d2c6d9ef9a17ea211b4d4021052a3672adb124b1463b2d727bf0af",
- "size": 71765624
+ "latest_version": "2.4.0",
+ "notes": "2.4.0 \u2014 front sound stage optimized further: expect the same or better bass response, usually with less distortion. To use it, calculate again from your existing measurement; no new measurement is needed.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.4.0/GSonicEvo32-2.4.0.msi",
+ "sha256": "f21f77eb0de9133f8dd8d7f1ae060080c145d38dfcd2224ebc216e0f72c7d9c4",
+ "size": 71736952
 }
