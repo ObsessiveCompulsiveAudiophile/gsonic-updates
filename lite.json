@@ -1,7 +1,7 @@
 {
- "latest_version": "1.0.8",
- "notes": "1.0.8 - tighter, better-timed bass; a smoother choice of bass settings; higher bass curves calculate through; calculations about twice as fast. To benefit, calculate again from the measurement you already have.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.8/GSonicEvoLite-1.0.8.msi",
- "sha256": "0c96285ed58dcb985485b1d62afcb4965324ddeac00699b67f6e8f7188097916",
- "size": 73571761
+ "latest_version": "1.0.9",
+ "notes": "1.0.9 - smoother crossovers for the center and surround speakers; a check of your speaker wiring; a more robust transfer. To benefit, calculate again from the measurement you already have.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.9/GSonicEvoLite-1.0.9.msi",
+ "sha256": "54616a8c85ab9a1533a9f501adbc5fc2906ec5bd9678dc355ee78e69f86ad176",
+ "size": 73657777
 }
