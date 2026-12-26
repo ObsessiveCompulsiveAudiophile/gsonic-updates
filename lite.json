@@ -1,7 +1,7 @@
 {
- "latest_version": "1.0.10",
- "notes": "1.0.10 - more even bass: the app now checks the bass note by note when it designs the subwoofer's filter. To benefit, calculate again from the measurement you already have.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.10/GSonicEvoLite-1.0.10.msi",
- "sha256": "f12db213a8022a3f10d452cdc56a4ea37650aa3e8ffc2a3be3702b940c6ad356",
- "size": 73698738
+ "latest_version": "1.0.11",
+ "notes": "1.0.11 - a better choice of crossover: where two settings keep the bass peaks equally low, the app now works out both and keeps the one that plays more evenly. To benefit, calculate again from the measurement you already have.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.11/GSonicEvoLite-1.0.11.msi",
+ "sha256": "977408e4362de3bd0ff302391c0ac79f723a6755596175a67f8aac3abbca13a7",
+ "size": 73735602
 }
