@@ -1,6 +1,6 @@
 {
   "latest_version": "3.0.10",
-  "notes": "3.0.10: no more false alarm about a silent subwoofer, a quick way to set your subwoofer's volume first (Help tab), and one file for problem reports - no need to measure again. Free update for all owners.",
+  "notes": "3.0.10: please update, even if everything works - if you ever need our help, we'll ask for a file that older versions can't make (Help tab). Also: no more false alarm about a silent subwoofer, and a quick way to set your subwoofer's volume first. You can keep your measurements. Free update for all owners.",
   "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.10/GSonicImmersive-3.0.10-Setup.msi",
   "sha256": "80550307a0cf1c9d11df2043ec1ae0aac6ea60777833beea972ac1df3677db72",
   "size": 71995392
