@@ -1,7 +1,7 @@
 {
- "latest_version": "1.0.12",
- "notes": "1.0.12 - fuller, better centered voices from the front speakers: on XT receivers the two are now worked out together, the smoother filter is taken where the bass is equally clean, and each front speaker gets its own distance when your seat is not in the middle. To benefit, calculate again from the measurement you already have.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.12/GSonicEvoLite-1.0.12.msi",
- "sha256": "91a4dbe646674d2961a0d0789a1aa3994eb7949cdf5685f47c257e9db547cd52",
- "size": 73772466
+ "latest_version": "1.0.13",
+ "notes": "1.0.13 - smoother center, surround and height speakers: the app searches every crossover more thoroughly before it picks one, bass peaks in these speakers are almost gone, and the center crosses above 120 Hz only where nothing lower works. The Review screen now saves a support bundle for any earlier result. To benefit, calculate again from the measurement you already have.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/lite-v1.0.13/GSonicEvoLite-1.0.13.msi",
+ "sha256": "24e019fa3e4c5b7f0e4abbb192bed15ccd2f7824bf592739303e9cec4f9d32de",
+ "size": 73862578
 }
