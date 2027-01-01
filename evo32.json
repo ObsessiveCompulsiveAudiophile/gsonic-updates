@@ -1,7 +1,7 @@
 {
- "latest_version": "2.4.0",
- "notes": "2.4.0 \u2014 front sound stage optimized further: expect the same or better bass response, usually with less distortion. To use it, calculate again from your existing measurement; no new measurement is needed.",
- "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.4.0/GSonicEvo32-2.4.0.msi",
- "sha256": "f21f77eb0de9133f8dd8d7f1ae060080c145d38dfcd2224ebc216e0f72c7d9c4",
- "size": 71736952
+ "latest_version": "2.5.0",
+ "notes": "2.5.0 \u2014 immersion optimized further: expect a more coherent sound stage and clear voices. A running calibration can be stopped at any time. To use it, calculate again from your existing measurement; no new measurement is needed.",
+ "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/v2.5.0/GSonicEvo32-2.5.0.msi",
+ "sha256": "3914a8c2c7897207485e71c6c2053a73ce74c683cdb7723da9fd6fbd3133b42f",
+ "size": 71884408
 }
