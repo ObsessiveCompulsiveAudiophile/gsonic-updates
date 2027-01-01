@@ -1,7 +1,7 @@
 {
-  "latest_version": "3.0.9",
-  "notes": "3.0.9: in Evo Lite/32 mode, GSonic tells you when something in the room buzzes along with the sweeps, and Rattle Finder helps you track it down - no need to measure again. Free update for all owners.",
-  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.9/GSonicImmersive-3.0.9-Setup.msi",
-  "sha256": "78600302b1d4970c5c508465587c1b4bce979b16698cc8c91c2b561849f17821",
-  "size": 71942144
+  "latest_version": "3.0.10",
+  "notes": "3.0.10: no more false alarm about a silent subwoofer, a quick way to set your subwoofer's volume first (Help tab), and one file for problem reports - no need to measure again. Free update for all owners.",
+  "download_url": "https://github.com/ObsessiveCompulsiveAudiophile/gsonic-updates/releases/download/gsi-v3.0.10/GSonicImmersive-3.0.10-Setup.msi",
+  "sha256": "80550307a0cf1c9d11df2043ec1ae0aac6ea60777833beea972ac1df3677db72",
+  "size": 71995392
 }
